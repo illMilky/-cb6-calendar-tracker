@@ -1,8 +1,8 @@
 # CB6 Public Calendar
 
-Last verified: 11/28 11:11 PM EST
+Last verified: 11/29 08:52 PM EST
 
-3 changes
+NO CHANGES
 
 ## Upcoming 30 days
 
@@ -29,6 +29,3 @@ CONFIRMED
 
 ## Changes
 
-- NEW: Community Board 6 Meeting (2026-12-17T19:00:00-05:00)
-- NEW: Environmental Protection, Sanitation Committee Briefing (2026-12-21T20:00:00-05:00)
-- NEW: Aging, Health, Recovery Services Committee Briefing (2026-12-07T19:00:00-05:00)
