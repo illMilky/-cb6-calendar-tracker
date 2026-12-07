@@ -1,6 +1,6 @@
 # CB6 Public Calendar
 
-Last verified: 12/05 08:35 PM EST
+Last verified: 12/06 08:48 PM EST
 
 NO CHANGES
 
