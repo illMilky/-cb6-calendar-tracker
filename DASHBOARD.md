@@ -1,8 +1,8 @@
 # CB6 Public Calendar
 
-Last verified: 12/08 11:39 PM EST
+Last verified: 12/10 03:47 AM EST
 
-1 changes
+NO CHANGES
 
 ## Upcoming 30 days
 
@@ -22,4 +22,3 @@ THIS BRIEFING WILL TAKE PLACE VIA WEBEX REGISTER USING THIS LINK:  <a href="htt
 
 ## Changes
 
-- UPDATED: Housing Stability, Social Service Committee Briefing (2026-12-22T19:00:00-05:00)
