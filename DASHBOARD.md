@@ -1,8 +1,8 @@
 # CB6 Public Calendar
 
-Last verified: 12/16 08:22 PM EST
+Last verified: 12/17 06:29 PM EST
 
-5 changes
+NO CHANGES
 
 ## Upcoming 30 days
 
@@ -29,8 +29,3 @@ CONFIRMED
 
 ## Changes
 
-- NEW: Community Board 6 Meeting (2027-01-13T19:00:00-05:00)
-- UPDATED: Community Board 6 Meeting (2026-12-17T19:00:00-05:00)
-- NEW: Community Board 6 Meeting (2027-02-11T19:00:00-05:00)
-- NEW: Community Board 6 Meeting (2027-03-11T19:00:00-05:00)
-- UPDATED: Housing Stability, Social Service Committee Briefing (2026-12-22T19:00:00-05:00)
