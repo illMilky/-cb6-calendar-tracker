@@ -1,6 +1,6 @@
 # CB6 Public Calendar
 
-Last verified: 12/21 11:18 AM EST
+Last verified: 12/21 09:02 PM EST
 
 1 changes
 
@@ -17,7 +17,7 @@ THIS BRIEFING WILL TAKE PLACE VIA WEBEX REGISTER USING THIS LINK:  <a href="htt
 07:00 PM UTC-05:00
 
 CONFIRMED
-
+<p>THIS BRIEFING WILL TAKE PLACE VIA WEBEX  REGISTER USING THIS LINK: <a href="https://tinyurl.com/cb6AgingJan27" target="_blank">https://tinyurl.com/cb6AgingJan27</a></p><p><b><u>AGENDA</u></b><b>:</b>    </p><p> 1.    PLAN THE WEBINAR ABOUT WORK REQUIREMENTS FOR SNAP RECIPIENTS</p><p>2.    PLAN THE WEBINAR ABOUT PRIMARY CARE</p><p>3.    AFFORDABILITY RESOURCE FAIR</p><p>4.    NEW BUSINESS</p><p></p><p>5.    NEXT MEETING DATE</p>
 
 
 ### 1/13 — Community Board 6 Meeting
@@ -29,4 +29,4 @@ CONFIRMED
 
 ## Changes
 
-- NEW: Aging, Health, Recovery Services Committee Briefing (2027-01-04T19:00:00-05:00)
+- UPDATED: Aging, Health, Recovery Services Committee Briefing (2027-01-04T19:00:00-05:00)
