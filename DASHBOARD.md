@@ -1,8 +1,8 @@
 # CB6 Public Calendar
 
-Last verified: 12/29 08:17 PM EST
+Last verified: 12/30 07:58 PM EST
 
-1 changes
+NO CHANGES
 
 ## Upcoming 30 days
 
@@ -29,4 +29,3 @@ CONFIRMED
 
 ## Changes
 
-- NEW: Select Committee for the Rockaway Beach Right of Way (2027-01-12T19:00:00-05:00)
